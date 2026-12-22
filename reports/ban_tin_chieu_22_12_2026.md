@@ -1,7 +1,7 @@
 # 📊 BẢN TIN TỔNG KẾT SAU GIỜ ĐÓNG CỬA PHIÊN (22/12/2026)
 **Thời gian:** 15h05 - 22/12/2026 | **Chiến lược:** Cân bằng chủ động săn sóng ngành  
 **Quy mô vốn:** 100.000.000 VNĐ | **Mục tiêu 3 tháng:** +10% đến +15% (110 - 115 triệu)  
-**Tỷ lệ tài sản hiện tại:** **37.14% Tiền mặt** (35,639,000 VNĐ) | **62.86% Cổ phiếu** (60,307,500 VNĐ)  
+**Tỷ lệ tài sản hiện tại:** **37.17% Tiền mặt** (35,639,000 VNĐ) | **62.83% Cổ phiếu** (60,229,999 VNĐ)  
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Mã CP | Khối lượng | Giá vốn | Thị giá | Giá trị TT (VNĐ) | Lãi/Lỗ (%) | Trạng thái / Ngày về | Khuyến nghị hành động cụ thể |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **NBC** *(Than Núi Béo)* | **1,500** | **8.30** | **7.90** | **11,850,000 VNĐ** | **-4.82%** | Khớp 16/10<br>*(Đã chốt 1k @ 8.6 & 3k @ 8.4, còn 1.5k)* | **NẮM GIỮ 1.500 CP CÒN LẠI**.<br>• Đã chốt 4.000 cp (lãi thực +600.000đ).<br>• Chặn lỗ -5%: **7.90** (thủng bán 1/2).<br>• Chốt lời 1: **9.10** (+9.6%).<br>• Chốt lời 2: **9.60** (+15.6%). |
-| **TCB** | **1,350** | **21.76** | **19.45** | **26,257,500 VNĐ** | **-10.62%** | Khớp 14/10<br>*(Đã nhận +450 cp cổ tức 50%)* | **TIẾP TỤC NẮM GIỮ**.<br>• Chặn lỗ -5%: **20.70** (thủng bán 1/2); -7%: **20.20**.<br>• Chốt lời 1: **23.95** (+10%).<br>• Chốt lời 2: **25.00 - 25.30** (+15% - 16%). |
-| **DCM** | **800** | **33.30** | **27.75** | **22,200,000 VNĐ** | **-16.67%** | Khớp 15/10<br>*(Đã về TK - Sẵn sàng GD)* | **TIẾP TỤC NẮM GIỮ**.<br>• Kê chốt 1/3 vùng **36.0 - 36.5**.<br>• Nâng chặn lãi: **34.00** (vốn 33.30). |
+| **NBC** *(Than Núi Béo)* | **1,500** | **8.30** | **8.40** | **12,600,000 VNĐ** | **+1.20%** | Khớp 16/10<br>*(Đã chốt 1k @ 8.6 & 3k @ 8.4, còn 1.5k)* | **NẮM GIỮ 1.500 CP CÒN LẠI**.<br>• Đã chốt 4.000 cp (lãi thực +600.000đ).<br>• Chặn lỗ -5%: **7.90** (thủng bán 1/2).<br>• Chốt lời 1: **9.10** (+9.6%).<br>• Chốt lời 2: **9.60** (+15.6%). |
+| **TCB** | **1,350** | **21.76** | **19.40** | **26,189,999 VNĐ** | **-10.85%** | Khớp 14/10<br>*(Đã nhận +450 cp cổ tức 50%)* | **TIẾP TỤC NẮM GIỮ**.<br>• Chặn lỗ -5%: **20.70** (thủng bán 1/2); -7%: **20.20**.<br>• Chốt lời 1: **23.95** (+10%).<br>• Chốt lời 2: **25.00 - 25.30** (+15% - 16%). |
+| **DCM** | **800** | **33.30** | **26.80** | **21,440,000 VNĐ** | **-19.52%** | Khớp 15/10<br>*(Đã về TK - Sẵn sàng GD)* | **TIẾP TỤC NẮM GIỮ**.<br>• Kê chốt 1/3 vùng **36.0 - 36.5**.<br>• Nâng chặn lãi: **34.00** (vốn 33.30). |
 
 * **Đánh giá sức khỏe danh mục:** Tài khoản đang phân bổ vào 3 mã trọng tâm: TCB (Ngân hàng - 1,350 cp sau chia cổ tức 50%), DCM (Phân bón - 800 cp) và NBC (Than - còn 1,500 cp). Đã bán hết 300 cp lẻ TD6 (@ 6.13, hòa vốn) và chốt lời thêm 3,000 cp NBC (@ 8.40, +300.000đ), nâng tổng lãi đã thực hiện lên **+600.000 VNĐ** và lượng **tiền mặt khả dụng lên 35.639.000 VNĐ** (~34.9% NAV). Toàn bộ cổ phiếu còn lại đều đã về tài khoản (T+0). Ưu tiên giữ tỷ trọng tiền mặt an toàn, tuân thủ chặt chẽ các mốc Stop-loss / Take-profit đã định sẵn.
 
@@ -29,38 +29,38 @@
 
 | Hạng | Mã CP | Ngành | Điểm số | Vị thế vs MA20 | Xung lực RSI | Vol / TB20p | GTGD (Tỷ) | Tỷ lệ R:R | Hành động khuyến nghị |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **#1** | **VIC** | Bất động sản | **85/100** [████████░░] | **+1.28%** (Sát nền) | **54.2** | **0.84x** | 402.2 tỷ | **2.4 : 1** | 🔥 MUA ƯU TIÊN (TOP 1) |
-| **#2** | **SHB** | Ngân hàng | **81/100** [████████░░] | **+0.51%** (Sát nền) | **47.3** | **1.34x** | 245.4 tỷ | **2.5 : 1** | 🔥 MUA ƯU TIÊN (TOP 1) |
-| **#3** | **HSG** | Thép - Kim loại | **81/100** [████████░░] | **+1.13%** (Sát nền) | **49.2** | **1.43x** | 36.5 tỷ | **2.6 : 1** | 🔥 MUA ƯU TIÊN (TOP 1) |
-| **#4** | **FPT** | Công nghệ - Viễn thông | **76/100** [███████░░░] | **+0.89%** (Sát nền) | **45.4** | **0.54x** | 554.5 tỷ | **6.9 : 1** | ✅ CANH MUA RUNG LẮC |
-| **#5** | **PVT** | Dầu khí - Năng lượng | **75/100** [███████░░░] | **+4.83%** (Hơi cao) | **52.9** | **1.83x** | 56.1 tỷ | **7.3 : 1** | ✅ CANH MUA RUNG LẮC |
-| **#6** | **MSB** | Ngân hàng | **70/100** [███████░░░] | **+3.74%** (Hơi cao) | **68.7** | **0.81x** | 129.2 tỷ | **2.4 : 1** | ✅ CANH MUA RUNG LẮC |
-| **#7** | **VNM** | Bán lẻ - Tiêu dùng | **70/100** [███████░░░] | **+2.15%** (Sát nền) | **57.1** | **1.32x** | 122.4 tỷ | **1.1 : 1** | ✅ CANH MUA RUNG LẮC |
-| **#8** | **BSI** | Chứng khoán | **68/100** [██████░░░░] | **+2.16%** (Sát nền) | **50.9** | **1.50x** | 14.2 tỷ | **2.6 : 1** | 👀 THEO DÕI NỀN GIÁ |
-| **#9** | **PC1** | Dầu khí - Năng lượng | **65/100** [██████░░░░] | **+2.67%** (Sát nền) | **58.4** | **0.78x** | 25.9 tỷ | **1.0 : 1** | 👀 THEO DÕI NỀN GIÁ |
-| **#10** | **PNJ** | Bán lẻ - Tiêu dùng | **61/100** [██████░░░░] | **+5.95%** (Hơi cao) | **46.9** | **0.97x** | 124.8 tỷ | **26.2 : 1** | 👀 THEO DÕI NỀN GIÁ |
+| **#1** | **VIC** | Bất động sản | **85/100** [████████░░] | **+1.32%** (Sát nền) | **54.2** | **0.73x** | 400.6 tỷ | **2.4 : 1** | 🔥 MUA ƯU TIÊN (TOP 1) |
+| **#2** | **VNM** | Bán lẻ - Tiêu dùng | **80/100** [████████░░] | **+2.24%** (Sát nền) | **58.3** | **0.60x** | 120.7 tỷ | **2.4 : 1** | 🔥 MUA ƯU TIÊN (TOP 1) |
+| **#3** | **FPT** | Công nghệ - Viễn thông | **76/100** [███████░░░] | **+2.28%** (Sát nền) | **49.5** | **0.56x** | 537.9 tỷ | **6.2 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#4** | **SHB** | Ngân hàng | **76/100** [███████░░░] | **+1.07%** (Sát nền) | **49.7** | **0.88x** | 241.9 tỷ | **2.3 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#5** | **CTS** | Chứng khoán | **75/100** [███████░░░] | **+3.38%** (Hơi cao) | **54.7** | **1.57x** | 43.8 tỷ | **2.2 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#6** | **PVT** | Dầu khí - Năng lượng | **71/100** [███████░░░] | **+1.10%** (Sát nền) | **46.1** | **1.23x** | 56.3 tỷ | **8.3 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#7** | **HSG** | Thép - Kim loại | **71/100** [███████░░░] | **+0.01%** (Sát nền) | **46.0** | **0.77x** | 36.1 tỷ | **2.8 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#8** | **PC1** | Dầu khí - Năng lượng | **70/100** [███████░░░] | **+1.52%** (Sát nền) | **54.8** | **0.50x** | 26.0 tỷ | **1.2 : 1** | ✅ CANH MUA RUNG LẮC |
+| **#9** | **MSB** | Ngân hàng | **68/100** [██████░░░░] | **+3.81%** (Hơi cao) | **69.6** | **0.43x** | 129.9 tỷ | **2.4 : 1** | 👀 THEO DÕI NỀN GIÁ |
+| **#10** | **CMG** | Công nghệ - Viễn thông | **65/100** [██████░░░░] | **+12.88%** (Hơi cao) | **61.2** | **1.35x** | 30.3 tỷ | **2.3 : 1** | 👀 THEO DÕI NỀN GIÁ |
 
 ---
 
 ## 🥊 IV. PHÂN TÍCH SO SÁNH ĐỐI ĐẦU (HEAD-TO-HEAD BATTLE)
 
-### 1. Nhóm Ngân Hàng: TCB (45 điểm - Đang giữ 1,350 cp) vs MBB (45 điểm)
+### 1. Nhóm Ngân Hàng: TCB (45 điểm - Đang giữ 1,350 cp) vs MBB (50 điểm)
 * **KẾT QUẢ:** **Chọn TCB** ➔ **Loại MBB**
 * **Lý do chi tiết:**
-  * **TCB:** Vận động vững trên MA20 (-6.19%), RSI 31.7 (giằng co), thanh khoản dẫn đầu 237 tỷ/phiên. Cấu trúc tích lũy rất khỏe.
-  * **MBB:** Vị thế -4.79% so với MA20, RSI 28.2, thanh khoản 176 tỷ. Cần thêm thời gian tích lũy mới có điểm mua an toàn.
+  * **TCB:** Vận động vững trên MA20 (-6.12%), RSI 31.3 (giằng co), thanh khoản dẫn đầu 238 tỷ/phiên. Cấu trúc tích lũy rất khỏe.
+  * **MBB:** Vị thế -3.81% so với MA20, RSI 32.4, thanh khoản 182 tỷ. Cần thêm thời gian tích lũy mới có điểm mua an toàn.
 
-### 2. Nhóm BĐS Khu Công Nghiệp: KBC (30 điểm) vs IDC (35 điểm)
+### 2. Nhóm BĐS Khu Công Nghiệp: KBC (30 điểm) vs IDC (28 điểm)
 * **KẾT QUẢ:** **Chọn KBC** ➔ **Ưu tiên hơn IDC**
 * **Lý do chi tiết:**
-  * **KBC:** Vị thế -2.29% so với MA20, RSI 35.9, khối lượng 1.05x bình quân. Tỷ lệ R:R = 1.5 : 1.
-  * **IDC:** Vị thế -4.25% so với MA20, RSI 38.7, áp lực cung bán tại vùng cản ngắn hạn cần thời gian hấp thụ.
+  * **KBC:** Vị thế -2.14% so với MA20, RSI 35.9, khối lượng 0.55x bình quân. Tỷ lệ R:R = 1.5 : 1.
+  * **IDC:** Vị thế -3.86% so với MA20, RSI 39.7, áp lực cung bán tại vùng cản ngắn hạn cần thời gian hấp thụ.
 
-### 3. Nhóm Hóa Chất: DCM (45 điểm - Đã khớp 800 cp) vs DGC (61 điểm)
+### 3. Nhóm Hóa Chất: DCM (45 điểm - Đã khớp 800 cp) vs DGC (44 điểm)
 * **KẾT QUẢ:** **Chọn DCM (Top đầu ngành)** ➔ **Loại DGC**
 * **Lý do chi tiết:**
-  * **DCM:** Cấu trúc Giá > MA20 > MA50 (-5.45% vs MA20), RSI 29.9, test cung cạn vol rút chân. Tỷ lệ R:R = 5.9 : 1.
-  * **DGC:** Vị thế +1.10% so với MA20, RSI 49.8, dòng tiền tổ chức chưa xác nhận đảo chiều.
+  * **DCM:** Cấu trúc Giá > MA20 > MA50 (-8.10% vs MA20), RSI 24.8, test cung cạn vol rút chân. Tỷ lệ R:R = 6.8 : 1.
+  * **DGC:** Vị thế -0.17% so với MA20, RSI 48.1, dòng tiền tổ chức chưa xác nhận đảo chiều.
 
 ---
 
